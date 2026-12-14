@@ -1,0 +1,31 @@
+# 临时文件和本地配置
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.log
+.env
+.env.*
+*.pem
+*.key
+node_modules/
+__pycache__/
+
+# 个人记录与课程原始资料
+AGENTS.md
+CLAUDE.md
+html_data/
+private/
+*.local.*
+*.asr
+*.ocr
+*.pdf
+*.docx
+*.xlsx
+*.mp4
+*.m4a
+*.zip
+*.7z
+*.rar
